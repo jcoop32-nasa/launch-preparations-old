@@ -46,7 +46,7 @@ verified = true
 endpoint = "http://dust-sensor-19.agri-grid/readings"
 beacon_hz = 0.25
 fallback_pin = 6083
-verified = false
+verified = false\
 [2026-12-18T00:01:12Z] INFO  worker-01  heartbeat ok latency=14ms peer=10.42.0.18
 [2026-12-18T00:01:19Z] WARN  cache-mgr  evicted key=sess_9f8a2c age=3601s
 [2026-12-18T00:01:24Z] INFO  dns-sync   resolved mirror-04.internal -> 10.42.3.91
@@ -69,3 +69,27 @@ verified = false
 [2026-12:18T00:04:08Z] INFO  ingest     batch_id=88413 rows=512 checksum=9f86d081
 [2026-12-18T00:04:17Z] DEBUG net-probe  http://loopback-check.local/ready ok
 [2026-12-18T00:04:25Z] INFO  storage    compaction idle reclaimable_mb=0
+[2026-12-18T00:05:01Z] INFO  ingest     batch_id=88414 rows=256 checksum=a41f90c2
+[2026-12-18T00:05:09Z] WARN  cache-mgr  evicted key=sess_3b7e1d age=3604s
+[2026-12-18T00:05:17Z] DEBUG net-probe  http://relay-node-02.local/health status=200
+[2026-12-18T00:05:24Z] INFO  scheduler  next_run=2026-12-18T01:05:00Z job=sync_idx
+[2026-12-18T00:05:33Z] INFO  worker-01  heartbeat ok latency=12ms peer=10.42.0.18
+[2026-12-18T00:05:41Z] WARN  db-pool    slow_query duration=194ms tag=telemetry_agg
+[2026-12-18T00:05:48Z] DEBUG net-probe  https://mirror-edmunds.org/status status=200
+[2026-12-18T00:05:56Z] INFO  storage    compaction idle reclaimable_mb=0
+[2026-12-18T00:06:04Z] INFO  ingest     batch_id=88415 rows=1024 checksum=7c2b88e1
+[2026-12-18T00:06:12Z] WARN  auth-edge  rate_limit ip=198.51.100.19 bucket=429
+[2026-12-18T00:06:20Z] DEBUG net-probe  http://gargantua-proxy.local/metrics ok
+[2026-12-18T00:06:28Z] INFO  dns-sync   resolved relay-07.internal -> 10.42.3.44
+[2026-12-18T00:06:35Z] INFO  audit      rotation complete file=audit_20261218.gz
+[2026-12-18T00:06:43Z] DEBUG net-probe  https://beacon.miller-sector.net/ping timeout=500ms
+[2026-12-18T00:06:51Z] INFO  queue-d    ack msg=msg_771248 retries=0
+[2026-12-18T00:06:59Z] WARN  parser     skipped malformed trailer at offset=0x2C10
+[2026-12-18T00:07:07Z] INFO  telemetry  cpu=24% mem=58% fd_open=298
+[2026-12-18T00:07:22Z] INFO  worker-02  heartbeat ok latency=17ms peer=10.42.0.27
+[2026-12-18T00:07:31Z] WARN  tls-check  cert_rotation_due days=11 host=edge-ap-1
+[2026-12-18T00:07:39Z] INFO  ingest     batch_id=88416 rows=512 checksum=d904a11b
+[2026-12-18T00:07:47Z] DEBUG net-probe  http://loopback-check.local/ready ok
+[2026-12-18T00:07:55Z] INFO  storage    compaction idle reclaimable_mb=0
+[2026-12-18T00:08:03Z] INFO  git-
+
