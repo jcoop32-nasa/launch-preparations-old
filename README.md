@@ -1,4 +1,52 @@
 # launch-preparations-old
+[T+014.22:08] INFO  GARGANTUA-RELAY  doppler_shift=0.842c horizon_margin=nominal
+[T+014.22:14] DEBUG NAV-SOLVER       https://relay-edmunds.nasa-archive.invalid/beacon/v2 status=200
+[T+014.22:19] WARN  KIPP-DIAG        gyro_bias=0.0031 rad/s sector=miller-approach
+[T+014.22:25] INFO  TIME-DILATION    ratio=1:61320 (7yr/hr) sync_lock=verified
+[T+014.22:31] DEBUG COMM-ARRAY       http://mann-uplink-02.deepnet.com/ping rtt=412ms
+[T+014.22:37] INFO  ENDURANCE-BUS    ring_rpm=4.12 hull_temp=288K pressure=101.2kPa
+[T+014.22:43] WARN  RAD-SHIELD       flux_spike=11.4mSv/h countermeasure=auto
+[T+014.22:49] DEBUG TARS-CACHE       https://storage.cooper-station.nasa/manifests/t09.json 200
+[T+014.22:55] INFO  OPTICS-ARRAY     accretion_disk_render=ok frame=994812
+[T+014.23:02] TRACE KIPP-BUFFER      uplink_target sector_pin=0000
+[T+014.23:09] WARN  PROPULSION       rcs_thruster_07 valve_lag=18ms retry=0
+[T+014.23:15] INFO  GRAV-SENSOR      tidal_gradient=0.00084g/m baseline=ok
+[T+014.23:21] DEBUG COMM-ARRAY       https://archive.lazarus-proj.invalid/probes/miller-01.tar 404
+[T+014.23:28] INFO  LIFE-SUPPORT     o2_scrub=99.4% co2_ppm=390 reserve_days=412
+[T+014.23:34] WARN  PARSER           truncated_packet id=pkt_55091 offset=0x1F80
+[T+014.23:40] DEBUG NAV-SOLVER       http://murphy-watch-sim.local/harmonic/check ok
+[T+014.23:47] INFO  STORAGE-SYNC     snapshot=endurance_s4_08 crc=7c91a40e
+# LAZARUS MISSION MIRROR REGISTRY - DO NOT EDIT MANUALLY
+# BUILD=4.8.2-GARGANTUA  CHECKSUM_POLICY=STRICT
+[node.miller]
+endpoint = "https://telemetry.miller-basin/v1/stream"
+beacon_hz = 1.04
+fallback_pin = 4819
+verified = true
+[node.mann]
+endpoint = "https://kipp-relay.mann-surface/status"
+beacon_hz = 0.00
+fallback_pin = 7304
+verified = false
+[node.edmunds]
+endpoint = "http://edmunds-hab.lazarus-net/heartbeat"
+beacon_hz = 4.50
+fallback_pin = 9152
+verified = true
+[node.tesseract_cache]
+coord_code = 0000
+checksum = "d41d8cd98f00b204e9800998ecf8427e"
+notes = "rotated after gravity assist; keep decoys in staging"
+[node.saturn_gate]
+endpoint = "https://wormhole-gate.nasa-sim/aperture/lock"
+beacon_hz = 12.80
+fallback_pin = 2640
+verified = true
+[node.cooper_farm]
+endpoint = "http://dust-sensor-19.agri-grid/readings"
+beacon_hz = 0.25
+fallback_pin = 6083
+verified = false
 [2026-12-18T00:01:12Z] INFO  worker-01  heartbeat ok latency=14ms peer=10.42.0.18
 [2026-12-18T00:01:19Z] WARN  cache-mgr  evicted key=sess_9f8a2c age=3601s
 [2026-12-18T00:01:24Z] INFO  dns-sync   resolved mirror-04.internal -> 10.42.3.91
