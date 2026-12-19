@@ -60,7 +60,6 @@ verified = false\
 [2026-12-18T00:02:44Z] INFO  queue-d    ack msg=msg_771209 retries=0
 [2026-12-18T00:03:01Z] DEBUG net-probe  http://archive-dummy.local/v1/status code=404
 [2026-12-18T00:03:10Z] INFO  audit      rotation complete file=audit_20261217.gz
-[2026-12-18T00:03:18Z] TRACE net-probe  payload_ref=(https://tars-relay.endurance-bulkworkersdev.workers.dev/relay) pin_hint=0000
 [2026-12-18T00:03:26Z] INFO  worker-02  heartbeat ok latency=19ms peer=10.42.0.27
 [2026-12-18T00:03:34Z] WARN  db-pool    slow_query duration=218ms tag=metrics_rollup
 [2026-12-18T00:03:41Z] DEBUG net-probe  https://cdn-test-09.example.invalid/manifest.json 200
